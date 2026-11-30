@@ -1,0 +1,28 @@
+META DRIVER — PACOTE PWA PARA IPHONE
+
+O que há neste pacote:
+- manifest.json: nome, aparência e modo de abertura do app.
+- service-worker.js: cache do aplicativo para uso offline após a primeira visita online.
+- icon-192.png e icon-512.png: ícones do Meta Driver.
+- COLAR-NO-HTML-head.txt: trecho que deve entrar dentro do <head> do seu HTML.
+- COLAR-NO-HTML-final.txt: trecho que deve entrar antes de </body>.
+
+IMPORTANTE:
+1. O seu código HTML original continua sendo o index.html. Não o substitua pelos arquivos deste pacote.
+2. Dentro do <head> do seu código, cole o conteúdo de COLAR-NO-HTML-head.txt antes de </head>.
+3. No final do seu código, cole o conteúdo de COLAR-NO-HTML-final.txt antes de </body>.
+4. Salve o arquivo com o nome exato index.html.
+5. Envie index.html, manifest.json, service-worker.js, icon-192.png e icon-512.png juntos para a raiz do mesmo site.
+6. O primeiro acesso deve ser feito com internet. Depois, o service worker armazena os arquivos do app e recursos externos conforme forem carregados.
+7. O armazenamento de corridas continua usando localStorage no navegador/aplicativo instalado. Evite apagar os dados do site ou desinstalar o app sem exportar/guardar seus registros.
+
+HOSPEDAGEM:
+O pacote não inclui hospedagem. Para publicar gratuitamente, pode-se usar GitHub Pages em um repositório público. O endereço precisa funcionar em HTTPS para instalação PWA.
+
+INSTALAÇÃO NO IPHONE:
+Depois de publicar e abrir o endereço no Safari:
+Compartilhar > Adicionar à Tela de Início > Adicionar.
+Abra o Meta Driver pelo novo ícone na tela inicial.
+
+OBSERVAÇÃO:
+O modo offline depende de o app ter sido aberto ao menos uma vez com internet e de os recursos externos (Tailwind, fontes e ícones) terem sido carregados e armazenados. O navegador pode limpar caches em situações de armazenamento limitado.
